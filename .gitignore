@@ -1,0 +1,24 @@
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+.mvn/timing.properties
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Node / Vite / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Environment variables
+.env
+.env.local
